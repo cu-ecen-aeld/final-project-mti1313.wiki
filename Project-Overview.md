@@ -1,2 +1,30 @@
 # Overview
+The purpose of this project is to create a device to monitor a laboratory fume hood sash height and to alert personnel if someone steps away from the fume hood and leaves the sash open beyond its minimum height via an audible alarm.
 
+# Target Build System
+Buildroot.
+
+# Hardware Platform
+The device will be built using a Raspberry Pi Zero W along with a Hall Effect Sensor and a PIR sensor.
+
+# Open Source Projects Used
+None.
+
+# Previously Discussed Content
+Linux, Buildroot.
+
+# New Content
+Raspberry Pi programming, external sensors.
+
+# Shared Material
+None.
+
+# Source Code Organization
+- Buildroot repo will be hosted here.
+- Application code will be hosted here.
+
+# Group Overview
+N/A
+
+# Schedule Page
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-mti1313/wiki/ProjectSchedule)
