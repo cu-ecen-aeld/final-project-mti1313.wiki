@@ -5,7 +5,7 @@ The purpose of this project is to create a device to monitor a laboratory fume h
 Buildroot.
 
 # Hardware Platform
-The device will be built using a Raspberry Pi Zero W along with a Hall Effect Sensor and a PIR sensor.
+The device will be built using a Raspberry Pi Zero W along with a Reed Switch, a PIR sensor and a Piezo Buzzer.
 
 # Open Source Projects Used
 None.
@@ -27,4 +27,4 @@ None.
 N/A
 
 # Schedule Page
-[Project Schedule](https://github.com/cu-ecen-aeld/final-project-mti1313/wiki/ProjectSchedule)
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-mti1313/wiki/Project-Schedule)
