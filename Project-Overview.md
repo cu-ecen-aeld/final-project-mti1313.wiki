@@ -27,4 +27,4 @@ None.
 N/A
 
 # Schedule Page
-[Project Schedule](https://github.com/cu-ecen-aeld/final-project-mti1313/wiki/Project-Schedule)
+[Project Schedule](https://github.com/users/mti1313/projects/1)
