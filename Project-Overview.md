@@ -31,3 +31,6 @@ N/A
 
 # Schedule Page
 [Project Schedule](https://github.com/users/mti1313/projects/1)
+
+# Project Video
+[Project Video](https://www.youtube.com/watch?v=cDaqnpISUgU)
